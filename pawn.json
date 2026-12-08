@@ -1,0 +1,19 @@
+{
+  "user": "vdgiapp",
+  "repo": "dq-notification",
+  "name": "dq-notification",
+  "version": "2.0.0",
+  "description": "Dynamic queued notifications for SA-MP and open.mp.",
+  "entry": "dq-notification.inc",
+  "dependencies": [
+    "IllidanS4/PawnPlus"
+  ],
+  "builds": [
+    {
+      "name": "main",
+      "version": "3.10.10",
+      "input": "test.pwn",
+      "output": "test.amx"
+    }
+  ]
+}
